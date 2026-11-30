@@ -1,0 +1,17 @@
+YMOR V3.7.6.5 — PETUNJUK BUILD APK DENGAN GITHUB
+
+1. Ekstrak file YMOR-GITHUB-MANUAL-V3.7.6.5-NATIVE-BUILD-FIX.zip di komputer.
+2. Buka repository GitHub yang akan dipakai untuk YMOR.
+3. Upload file Ymor-Android-Project.zip ke root repository.
+4. Upload folder .github/workflows/build-apk.yml ke lokasi yang sama persis di repository: .github/workflows/build-apk.yml.
+   - Jika GitHub web tidak menerima folder, buat folder .github, lalu workflows, kemudian upload build-apk.yml.
+5. Pastikan hanya ada satu ZIP source proyek di root repository agar workflow tidak salah memilih arsip.
+6. Buka tab Actions. Pilih workflow "Build Ymor APK".
+7. Jalankan "Run workflow" pada branch utama. Workflow juga berjalan otomatis saat perubahan di-push ke main/master.
+8. Setelah job berhasil, buka run yang selesai dan unduh artifact bernama Ymor-Android-APK. Di dalamnya ada Ymor.apk dan checksum.
+
+CATATAN:
+- File ini berisi source proyek dan workflow; bukan APK yang sudah dikompilasi.
+- V3.7.6.5 memperbaiki native build CMake/Ninja yang sebelumnya berhenti pada :opusDecoder:buildOpusJni.
+- Build final tetap harus dikonfirmasi oleh GitHub Actions.
+- Jangan jadikan repository publik sebelum memeriksa dan membatasi API key yang sudah ada di source upstream.
